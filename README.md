@@ -1,64 +1,69 @@
-### Hi there 👋
+![banner](./2000_600px.gif)
 
-<!--
-**adnaan-tariq/adnaan-tariq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm Muhammad Adnan Tariq 👋</h1>
+<h3 align="center">Generative AI Engineer · BS Computer Science (COMSATS, CGPA 3.80) · Sahiwal, Pakistan</h3>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-![logo](https://github.com/adnaan-tariq/adnaan-tariq/blob/main/2000_600px.gif)
-<h1 align="center">Hi 👋, I'm Muhammad Adnan</h1>
-<h3 align="center">A passionate learner from Pakistan.</h3>
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=adnaan-tariq&label=Profile%20views&color=0e75b6&style=flat" alt="adnaan-tariq" /> </p>
-
-<p align="left"> <a href="https://twitter.com/adnaaan_tariq" target="blank"><img src="https://img.shields.io/twitter/follow/adnaaan_tariq?logo=twitter&style=for-the-badge" alt="adnaaan_tariq" /></a> </p>
-
-- 🔭 I’m currently working on **AI/ML projects and Generative AI applications**
-
-- 🌱 I’m currently learning **Agentic AI, Transfer Learning, and Full-Stack Development**
-
-- 👯 I’m looking to collaborate on **AI-powered tools and open-source projects**
-
-- 🤝 I’m looking for help with **scaling AI applications and contributing to impactful projects**
-
-- 💬 Ask me about **AI, Machine Learning, NLP, and Computer Vision**
-
-- 📫 How to reach me **adnantariq966@gmail.com**
-
-- ⚡ Fun fact **I build AI agents that can diagnose diseases and detect fake news!**
-
-<h3 align="left">Recent Projects:</h3>
-
-| Project | Description | Tech Stack |
-|---------|-------------|------------|
-| [CareGenix](https://github.com/adnaan-tariq/CareGenix) | Healthcare platform powered by 5 autonomous AI agents for patient care — from intake to diagnosis and treatment planning | Python, React, AWS Bedrock, Docker, N8N |
-| [TruthCheck (Fake News Detection)](https://github.com/adnaan-tariq/fake-news-detection) | AI-powered fake news detector using fine-tuned BERT + BiLSTM + Attention with ~93% accuracy | Python, BERT, Streamlit |
-| [GenAI Community](https://github.com/adnaan-tariq/GenAI-Community) | AI-driven content generation tool for text, images, videos, and memes with news retrieval | Python, Streamlit, Groq, Hugging Face |
-| [Writing Assistant](https://github.com/adnaan-tariq/Writing-Assistant) | IELTS/TOEFL essay preparation tool providing detailed feedback on grammar, vocabulary, and structure | Python, Streamlit, Groq |
-| [Image Analysis](https://github.com/adnaan-tariq/Image-Analysis) | AI-powered image analysis using Google Gemini for generating titles, descriptions, and explanations | Python, Google Gemini |
-| [Video Analysis](https://github.com/adnaan-tariq/Video-Analysis) | Video content analysis using Google Gemini with frame extraction via OpenCV for scene descriptions and narratives | Python, Google Gemini, OpenCV |
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/adnaaan_tariq" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="adnaaan_tariq" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/adnaantariq" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="adnaantariq" height="30" width="40" /></a>
-<a href="https://fb.com/adnantaariq" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="adnantaariq" height="30" width="40" /></a>
-<a href="https://instagram.com/adnaan_tariq" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="adnaan_tariq" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://adnantariq.pk"><img src="https://img.shields.io/badge/Portfolio-adnantariq.pk-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://scholar.google.com/citations?user=AFx0EBYAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-Publications-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
+  <a href="https://orcid.org/0009-0008-9238-6006"><img src="https://img.shields.io/badge/ORCID-0009--0008--9238--6006-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
+  <a href="https://www.linkedin.com/in/adnaantariq"><img src="https://img.shields.io/badge/LinkedIn-adnaantariq-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/adnaaan_tariq"><img src="https://img.shields.io/badge/X-adnaaan__tariq-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://streamlit.io" target="_blank" rel="noreferrer"> <img src="https://streamlit.io/images/brand/streamlit-mark-color.svg" alt="streamlit" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> </p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=adnaan-tariq&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=adnaan-tariq&show_icons=true&locale=en" alt="adnaan-tariq" /></p>
+## About me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=adnaan-tariq&" alt="adnaan-tariq" /></p>
+- 🎓 Graduated in **BS Computer Science** from COMSATS University Islamabad, Sahiwal Campus (2022–2026, CGPA 3.80/4.00)
+- 🧠 I build **LLM apps, RAG pipelines and multi-agent systems**, mostly for healthcare
+- 📄 First author of papers in **Expert Systems With Applications** (IF 9.4) and **CMES** (IF 2.9)
+- 🏆 **Top 6 of 4,500+** at GenAI.Works BuildwithAI 2024
+- 💼 Previously **Python AI Engineer Intern** at AI 3D Scanning Solutions Inc.
+- 💬 Ask me about **GenAI, RAG, AI agents, medical imaging and federated learning**
+- 📫 Reach me at **adnantariq966@gmail.com**
+
+## 📄 Research
+
+| Paper | Venue | Status |
+|---|---|---|
+| [Rule-based BloodCell: Interpretable and Actionable Hematological Classification using ConvNeXt-Tiny](https://doi.org/10.1016/j.eswa.2026.134553) | Expert Systems With Applications (IF 9.4) | Published · First author |
+| [Federated Deep Learning in Intelligent Urban Ecosystems: A Systematic Review of Smart Cities, Homes, Buildings and Healthcare](https://doi.org/10.32604/cmes.2026.078672) | CMES – Computer Modeling in Engineering & Sciences (IF 2.9) | Published · First author |
+| An Explainable Counterfactual and Agent-Assisted ML Framework for Emotion-Aware Digital Mental Well-Being Decision Support | Applied Computational Intelligence and Soft Computing | Under review · Co-author |
+
+## 🚀 Featured work
+
+| Project | What it does | Stack |
+|---|---|---|
+| **Medrotic** (Final Year Project, AI/ML lead) | Web-based healthcare system: prescription OCR, X-ray and test-report analysis with doctor approval, and a RAG chatbot over patient records | Mistral OCR, MedGemma, LangChain, ChromaDB, FastAPI, ASP.NET Core, Angular |
+| [CareGenix](https://github.com/adnaan-tariq/CareGenix) · [demo](https://caregenix.netlify.app/) | Five autonomous AI agents covering the patient journey, from intake to diagnosis, treatment planning and follow-up. Built at the GenAI.Works Agentic Hackathon 2025 | Python, React, AWS Bedrock, PostgreSQL, FHIR, n8n, Docker |
+| [Cancer Companion](https://github.com/adnaan-tariq/cancer-campanion) · [demo](https://cancer-campanion.vercel.app) | Explains medical reports in plain language, guides treatment options and finds clinical trials. Built for the Kaggle Med-Gemma Impact Challenge | React, TypeScript, Supabase Edge Functions |
+| [CivicPulse](https://github.com/ibtisamafzal/CivicPulse) · [demo](https://civic-pulse-beta.vercel.app) | Civic intelligence for Montgomery: neighbourhood health scores, anomaly alerts and daily audio briefings | Node.js, Express, Cloud Run, Perplexity, Firecrawl, ElevenLabs |
+| [Solar Observatory](https://github.com/adnaan-tariq/solar-observatory-android) | Android app for live solar generation, home energy flow, net-metering bills and grid demand alerts | Android |
+| [GenAI Community](https://github.com/adnaan-tariq/GenAI-Community) · [demo](https://daily-ai-newss.streamlit.app/) | Multi-modal content generator (text, images, video, memes) with AI news summaries. **Top 6 / 4,500+** at BuildwithAI 2024 | Python, Streamlit, Hugging Face, Groq |
+| [TruthCheck](https://github.com/adnaan-tariq/fake-news-detection) | Fake news detector using fine-tuned BERT + BiLSTM + attention, about 93% accuracy | Python, BERT, Streamlit |
+
+## 🛠️ Tech stack
+
+**Languages**
+
+<p><img src="https://skillicons.dev/icons?i=python,ts,js,cpp,cs&theme=dark" alt="languages" /></p>
+
+**AI / ML:** LangChain · RAG · ChromaDB · Pinecone · sentence-transformers · MedGemma · Mistral OCR · TensorFlow/Keras · Federated Learning · Claude API · FastMCP
+
+**Backend & frameworks**
+
+<p><img src="https://skillicons.dev/icons?i=fastapi,dotnet,nodejs,angular,react,nextjs,tailwind&theme=dark" alt="frameworks" /></p>
+
+**Data, cloud & tooling**
+
+<p><img src="https://skillicons.dev/icons?i=supabase,postgres,aws,gcp,azure,vercel,docker,git,githubactions&theme=dark" alt="tools" /></p>
+
+Also: n8n · Clerk · Stripe · Sanity · Sentry · PostHog · Resend · Upstash
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=adnaan-tariq&theme=transparent" alt="GitHub stats" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=adnaan-tariq&theme=transparent&hide_border=true" alt="GitHub streak" />
+</p>
